@@ -1,29 +1,43 @@
-import type { Metadata } from "next";
-import { Inter } from "next/font/google";
-import { ClerkProvider } from "@clerk/nextjs";
-import "./globals.css";
+import type { Metadata } from 'next'
+import { Inter } from 'next/font/google'
+import { ClerkProvider } from '@clerk/nextjs'
+import './globals.css'
+import { Separator } from '@/components/ui/separator'
+import NavBar from '@/components/NavBar'
+import ThemeProvider from '@/providers/ThemeProvider'
+import { cn } from '@/lib/utils'
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
+const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 
 export const metadata: Metadata = {
-  title: "Remind App",
-  description: "A simple reminder app built with Next.js and Clerk",
-};
+  title: 'Remind App',
+  description: 'A simple reminder app built with Next.js and Clerk',
+}
 
 export default function RootLayout({
   children,
 }: Readonly<{
-  children: React.ReactNode;
+  children: React.ReactNode
 }>) {
   return (
     <ClerkProvider>
-      <html lang='en'>
-        <body className={inter.className}>
-          <div className='min-h-screen w-full flex flex-col items-center dark:bg-black'>
-            {children}
-          </div>
+      <html
+        lang="en"
+        className={cn(inter.className, 'dark')}
+        style={{ colorScheme: 'dark' }}
+      >
+        <body>
+          <ThemeProvider>
+            <div className="min-h-screen w-full flex flex-col items-center dark:bg-black">
+              <NavBar />
+              <Separator />
+              <main className="flex flex-grow w-full justify-center items-center dark:bg-neutral-950">
+                {children}
+              </main>
+            </div>
+          </ThemeProvider>
         </body>
       </html>
     </ClerkProvider>
-  );
+  )
 }

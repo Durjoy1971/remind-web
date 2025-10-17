@@ -1,6 +1,5 @@
-import { UserButton } from "@clerk/nextjs";
-
+import { UserButton } from '@clerk/nextjs'
 
 export default function Home() {
-  return <UserButton />;
+  return <h1>Hello</h1>
 }
