@@ -22,6 +22,10 @@ https://ui.shadcn.com/docs/installation/next
 
 npx shadcn@latest add
 
-# install next theme
+# Install next theme
 
 https://github.com/pacocoursey/next-themes?tab=readme-ov-file
+
+# Setup Prisma with NextJS
+
+https://www.prisma.io/docs/guides/nextjs

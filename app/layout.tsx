@@ -25,6 +25,7 @@ export default function RootLayout({
         lang="en"
         className={cn(inter.className, 'dark')}
         style={{ colorScheme: 'dark' }}
+        suppressHydrationWarning
       >
         <body>
           <ThemeProvider>
