@@ -29,3 +29,8 @@ https://github.com/pacocoursey/next-themes?tab=readme-ov-file
 # Setup Prisma with NextJS
 
 https://www.prisma.io/docs/guides/nextjs
+
+# Setup React Hook Form & zod
+
+https://react-hook-form.com/get-started
+https://zod.dev/
