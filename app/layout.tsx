@@ -11,7 +11,7 @@ import { Toaster } from 'sonner'
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 
 export const metadata: Metadata = {
-  title: 'Remind App',
+  title: 'Remora Website',
   description: 'A simple reminder app built with Next.js and Clerk',
 }
 
