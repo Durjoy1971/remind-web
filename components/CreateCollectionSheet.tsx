@@ -37,7 +37,6 @@ import { toast } from 'sonner'
 import { LoaderCircleIcon } from 'lucide-react'
 import { useRouter } from 'next/navigation'
 
-
 interface Props {
   open: boolean
   onOpenChange: (open: boolean) => void
@@ -49,15 +48,15 @@ function CreateCollectionSheet({ open, onOpenChange }: Props) {
     resolver: zodResolver(createCollectionSchema),
   })
 
-  const router = useRouter();
+  const router = useRouter()
 
   const onSubmit = async (data: CreateCollectionSchemaType) => {
     try {
       await createCollection(data)
       toast.success('Collection created successfully')
       openChangeWrapper(false)
-      router.refresh();
-    } catch (e: unknown) {
+      router.refresh()
+    } catch {
       toast.error('Failed to create collection')
     }
   }
